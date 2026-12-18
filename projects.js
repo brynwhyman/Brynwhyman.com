@@ -11,6 +11,12 @@
 
 window.PROJECTS = [
   {
+    title: "Word Has It",
+    image: "images/word-has-it.jpg",
+    blurb: "",
+    url: "https://wordhasit.app",
+  },
+  {
     title: "Shipped Anyway",
     image: "images/shipped-anyway.jpg",
     blurb: "",
