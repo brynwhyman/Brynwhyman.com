@@ -11,6 +11,11 @@
 
 window.PROJECTS = [
   {
+    title: "Sill",
+    image: "images/sill.jpg",
+    blurb: "",
+  },
+  {
     title: "Word Has It",
     image: "images/word-has-it.jpg",
     blurb: "",
