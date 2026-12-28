@@ -11,6 +11,12 @@
 
 window.PROJECTS = [
   {
+    title: "Inflationary Pressures",
+    image: "images/inflationary-pressures.jpg",
+    blurb: "",
+    url: "https://brynwhyman.github.io/Inflationary-pressures/",
+  },
+  {
     title: "Sill",
     image: "images/sill.jpg",
     blurb: "",
